@@ -1,0 +1,17 @@
+{
+  "title": "Homemade salami pizza",
+  "format": "carousel",
+  "post_type": "food",
+  "photo_dates": ["2026-11-23"],
+  "season": ["autumn", "winter", "cold season"],
+  "tags": ["pizza", "homemade", "salami", "dough", "dinner", "comfort food", "baking"],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {"file": "1.jpg", "alt": "A homemade rectangular salami pizza with golden crust and melted cheese on baking paper, seen from above on a baking tray."},
+    {"file": "2.mp4", "alt": "Slow close-up video of the salami pizza with bubbling cheese, oregano and a crisp, golden crust."},
+    {"file": "3.jpg", "alt": "The whole salami pizza from above on brown baking paper, with oregano and slices of salami evenly spread."},
+    {"file": "4.jpg", "alt": "The pizza cut into squares and strips on baking paper, with a pizza wheel resting on the tray."},
+    {"file": "5.jpg", "alt": "Cut pieces of a pizza with tomato sauce and cheese lined up on baking paper on a dark tray."}
+  ]
+}
