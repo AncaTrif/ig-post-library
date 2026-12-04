@@ -1,0 +1,32 @@
+{
+  "title": "Babka Time: Pistachio Babka",
+  "format": "single_image",
+  "post_type": "food",
+  "photo_dates": [
+    "2025-12-26"
+  ],
+  "season": [
+    "winter",
+    "december",
+    "christmas"
+  ],
+  "tags": [
+    "babka",
+    "pistachio",
+    "braided bread",
+    "sweet bread",
+    "yeast",
+    "baking",
+    "december",
+    "tea",
+    "home"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "image.jpg",
+      "alt": "Close-up of a braided pistachio babka with a dark caramelized crust, golden swirls and whole pistachios on a white plate, with the text \"Babka time\" in blue at the top."
+    }
+  ]
+}
