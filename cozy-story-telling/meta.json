@@ -1,0 +1,16 @@
+{
+  "title": "Story time with Ion Creanga",
+  "format": "single_image",
+  "post_type": "lifestyle",
+  "photo_dates": ["2026-11-07"],
+  "season": ["autumn", "winter", "cold season"],
+  "tags": ["story time", "ion creanga", "electrecord", "vinyl", "romanian fairy tales", "family", "cozy", "home", "childhood"],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "image.jpg",
+      "alt": "A hand holds up the colorful cover of an old Electrecord vinyl of Ion Creanga's fairy tales, showing a stylized orange goat and a red wolf-fox at a table, in a cozy living room with curtains and a plant."
+    }
+  ]
+}
