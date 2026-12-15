@@ -1,0 +1,17 @@
+{
+  "title": "Black bean pumpkin stew: the kitchen witch",
+  "format": "carousel",
+  "post_type": "food",
+  "photo_dates": ["2026-11-20"],
+  "season": ["autumn", "winter", "cold season"],
+  "tags": ["black beans", "pumpkin", "hokkaido", "stew", "witch", "storytelling", "cooking with kids", "cozy", "one pot"],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {"file": "1.jpg", "alt": "A kitchen counter with a red hokkaido pumpkin, a white bowl of black beans, shallots, a rolling pin and upturned glasses on a striped towel. Text on the white panel: Sometimes I tell stories to my daughter, and many of them are about a witch."},
+    {"file": "2.jpg", "alt": "A large black pot of black bean and pumpkin stew with golden pumpkin cubes, stirred with a wooden spoon. Text on the white panel: A witch who cooks, brews, collects and preserves. She has all the amazing ingredients and the medicine that heals."},
+    {"file": "3.jpg", "alt": "Close view of the stew pot with pumpkin cubes and a wooden spoon. Text on the white panel: A good witch, that is, and must be, according to my daughter."},
+    {"file": "4.mp4", "alt": "Video of the black bean and pumpkin stew bubbling in the pot while a wooden spoon stirs it."},
+    {"file": "5.jpg", "alt": "A white bowl of black bean and pumpkin stew with rice. Text on the white panel: This black bean pumpkin stew got me in witch mode. Not to mention that it was delicious."}
+  ]
+}
