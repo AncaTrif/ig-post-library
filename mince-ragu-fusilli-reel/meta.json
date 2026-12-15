@@ -1,0 +1,34 @@
+{
+  "title": "Red wine ragù with pantry dry sausages and fusilloni (reel)",
+  "format": "reel",
+  "cover": "cover.jpg",
+  "post_type": "food",
+  "photo_dates": [
+    "2026-11-16"
+  ],
+  "season": [
+    "winter",
+    "cold season"
+  ],
+  "tags": [
+    "ragu",
+    "red wine",
+    "carnati",
+    "romanian",
+    "mince",
+    "fusilloni",
+    "pasta",
+    "dutch oven",
+    "winter",
+    "guests",
+    "comfort food"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "reel.mp4",
+      "alt": "A kitchen video of a red wine ragù with pantry dry sausages being made in a Dutch oven: diced dry sausages, onion, carrot, mince, spices, Worcestershire sauce and tomato, followed by fusilloni boiling and a plate of pasta with ragù and grated Parmesan."
+    }
+  ]
+}
