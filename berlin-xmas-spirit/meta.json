@@ -1,0 +1,28 @@
+{
+  "title": "Berlin Xmas Spirit",
+  "format": "carousel",
+  "post_type": "lifestyle",
+  "photo_dates": ["2026-12-07"],
+  "season": ["winter", "christmas", "cold season"],
+  "tags": ["berlin", "christmas", "walk", "coffee", "city stroll", "shop window", "winter", "creativity", "slow living"],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "1.jpg",
+      "alt": "A Berlin shop window decorated for Christmas, with a table of gifts, wrapping paper and a velvet cushion with red candles, a fur coat on display, and bare trees and buildings reflected in the glass."
+    },
+    {
+      "file": "2.jpg",
+      "alt": "Wooden café tables and chairs with dark cushions under a large parasol on a cobbled Berlin pavement, in front of a brick wall and a window with a hand-written punch sign."
+    },
+    {
+      "file": "3.jpg",
+      "alt": "A hand with a gold nail polish holding a small white takeaway coffee cup with a lid over a grey pavement scattered with autumn leaves."
+    },
+    {
+      "file": "4.jpg",
+      "alt": "A quiet Berlin street in winter with bare trees, parked bicycles, brick and white buildings, a café with a parasol and a person in a green coat walking ahead."
+    }
+  ]
+}
