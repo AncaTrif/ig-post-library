@@ -1,0 +1,75 @@
+{
+  "title": "New Year's Eve Bread Traditions",
+  "format": "carousel",
+  "cover": "01.jpg",
+  "post_type": "food",
+  "photo_dates": [
+    "2026-02-08",
+    "2026-11-02",
+    "2026-12-01",
+    "2026-12-05"
+  ],
+  "season": [
+    "winter",
+    "new year"
+  ],
+  "tags": [
+    "new year's eve",
+    "bread traditions",
+    "homemade bread",
+    "food traditions",
+    "happy new year"
+  ],
+  "pin_to_date": "2026-12-30",
+  "not_before": "2026-12-28",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A round, deeply scored loaf with a crackled golden crust on baking paper in a dark pot. Text: Around the world, a coin or a charm hides in festive New Year bread."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Rounded bread rolls with pressed patterns on baking paper. Text: In Greece the New Year bread is cut at midnight, and in Georgia the coin's finder is blessed by Saint Basil."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "A hand holding a torn bread roll with a soft crumb over a leaf-patterned tablecloth. Text: In Bulgaria, bread is seen as a soul and is traditionally broken by hand."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A blue and white speckled bowl full of golden bread rolls. Text: In France and Italy, a loaf placed upside down is said to bring bad luck."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "A rustic round loaf with a cracked dark crust in a dark blue pan. Text: In Russian folk belief, bread crumbs are given to the birds, never thrown away."
+    },
+    {
+      "file": "06.jpg",
+      "alt": "A hand holding half a sliced loaf with an open crumb in front of a window. Text: In old folk belief, a big air hole in a cut loaf is a bad sign."
+    },
+    {
+      "file": "07.jpg",
+      "alt": "A hand holding two golden bread rolls above a pine floor. Text: In Scotland, the first visitor after midnight brings food like shortbread."
+    },
+    {
+      "file": "08.jpg",
+      "alt": "A hand holding a round golden roll above a pine floor. Text: In Ireland, stale bread is banged on doors and walls on New Year's Eve."
+    },
+    {
+      "file": "09.jpg",
+      "alt": "A hand holding a golden, crackled round loaf with a split crust above a pine floor. Text: In some old German folk custom, no one bakes in the twelve nights after Christmas."
+    },
+    {
+      "file": "10.jpg",
+      "alt": "A rustic seeded loaf on a wooden board. Text: An old belief says empty cupboards foretell a lean year."
+    },
+    {
+      "file": "11.jpg",
+      "alt": "A hand holding half a sliced loaf with an open, airy crumb. Text: In Serbia, at Christmas the family spins the bread and everyone tears off a piece."
+    },
+    {
+      "file": "12.jpg",
+      "alt": "A woven basket of freshly baked rolls. Text: In Russia, bread is served with salt to honoured guests."
+    }
+  ]
+}
