@@ -1,0 +1,17 @@
+{
+  "title": "Xmas Vibe Berlin",
+  "format": "carousel",
+  "post_type": "lifestyle",
+  "photo_dates": ["2026-12-05", "2026-12-13"],
+  "season": ["winter", "christmas", "cold season"],
+  "tags": ["berlin", "snow", "christmas", "cozy home", "balcony", "fairy lights", "winter", "home cooking", "slow living"],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {"file": "1.jpg", "alt": "A snowy Berlin square seen from a balcony, with a closed parasol in the foreground, snow-covered cars and trees, and a red-brick church with a tall spire."},
+    {"file": "2.jpg", "alt": "A light green rattan chair and small table on a snow-dusted balcony, seen through a white French window, with snowy trees and a yellow building across the street."},
+    {"file": "3.jpg", "alt": "A black cast-iron pan of chicken stew with peas, carrots, red pepper, mushrooms and dark greens, on a woven mat and a pale green leaf-print tablecloth."},
+    {"file": "4.jpg", "alt": "A dining table in the evening with a large rattan pendant lamp, a vase of dried flowers, woven placemats and a patterned cloth, and a mirror with fairy lights in the background."},
+    {"file": "5.jpg", "alt": "A warm evening view of a kitchen and dining area with a wooden floor, a table under a pendant lamp in front of a tall window, a dark shelf with baskets and a stove on the right."}
+  ]
+}
