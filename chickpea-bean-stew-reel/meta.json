@@ -1,0 +1,37 @@
+{
+  "title": "Chickpea and bean stew with rice (reel)",
+  "format": "reel",
+  "cover": "cover.jpg",
+  "post_type": "food",
+  "photo_dates": [
+    "2026-11-08"
+  ],
+  "season": [
+    "autumn",
+    "winter",
+    "cold season"
+  ],
+  "tags": [
+    "stew",
+    "chickpeas",
+    "kidney beans",
+    "rice",
+    "potato",
+    "squash",
+    "vegetarian",
+    "one pot",
+    "comfort food",
+    "autumn",
+    "slow food",
+    "home cooking",
+    "healthy eating"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "reel.mp4",
+      "alt": "A kitchen video of a chickpea and kidney bean stew with rice being made in a Dutch oven: red onion and carrots sauteing, spices, tomato sauce, potatoes and squash, beans and chickpeas going in, rice cooking in a pot, ending with a photo of the stew over rice in a blue and white bowl."
+    }
+  ]
+}
