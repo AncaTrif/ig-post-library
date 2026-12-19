@@ -1,0 +1,82 @@
+{
+  "title": "Bread From Scratch",
+  "format": "carousel",
+  "post_type": "food",
+  "photo_dates": [
+    "2026-11-02",
+    "2026-11-07",
+    "2026-11-14",
+    "2026-12-05"
+  ],
+  "season": [
+    "autumn",
+    "cold season"
+  ],
+  "tags": [
+    "sourdough",
+    "sourdough starter",
+    "bread from scratch",
+    "autolyse",
+    "bulk fermentation",
+    "dutch oven",
+    "homemade bread",
+    "baking",
+    "slow food"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A round, golden-brown sourdough loaf with several slashes across the top in a black cast iron pot lined with baking paper. Text: Sourdough bread baking takes quite some preparation."
+    },
+    {
+      "file": "02.mp4",
+      "alt": "A hand stirring flour into water in a small glass jar to feed a sourdough starter. Text: It starts one or two weeks before,"
+    },
+    {
+      "file": "03.mp4",
+      "alt": "Water being poured into a glass jar of starter, then a hand stirring it on a kitchen scale on day 3. Text: with feeding the starter daily,"
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A hand holding a glass jar of bubbly starter labelled Vollkorn, with a blue rubber band marking its height, in a bright kitchen. Text: and letting it get stronger day by day."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Two glass jars of sourdough starter labelled Weizen and Roggen Vollkorn, each with a rubber band, standing on a checked cloth in front of a window. Text: This usually happens at a room temp of 22-24 C, so I put the weck jars close to a heating source, though not too close;"
+    },
+    {
+      "file": "06.jpg",
+      "alt": "A spoon lifting active, creamy starter from a glass bowl, with a second jar of starter beside it on a striped cloth. Text: Once the starter is ready, the whole process begins:"
+    },
+    {
+      "file": "07.mp4",
+      "alt": "A hand mixing flour and water into a rough dough in a stainless steel pot. Text: I start with the autolyse of flour and water and leave it be for 45 minutes."
+    },
+    {
+      "file": "08.mp4",
+      "alt": "A hand pouring a small blue cup of salt onto dough in a steel pot on a leaf-patterned cloth. Text: Then I add the active sourdough starter, salt and any other ingredients like seeds or walnuts;"
+    },
+    {
+      "file": "09.mp4",
+      "alt": "A hand kneading soft dough in a steel pot. Text: Just knead for 8-10 minutes and do the stretch and folds;"
+    },
+    {
+      "file": "10.mp4",
+      "alt": "A hand lifting a checked cloth over dough resting in a steel bowl on a wooden floor. Text: Then I shape the loaf and leave it for a cold overnight proof in the fridge;"
+    },
+    {
+      "file": "11.jpg",
+      "alt": "A round scored sourdough dough on baking paper, ready for the oven. Text: The next morning I warm up the Dutch oven at 240 degrees and I put the dough in after 40 minutes;"
+    },
+    {
+      "file": "12.jpg",
+      "alt": "A freshly baked round loaf with deep slashes and a crackled, caramel-brown crust on baking paper in a black pot."
+    },
+    {
+      "file": "13.jpg",
+      "alt": "A hand holding half a sliced sourdough loaf to show its open, airy crumb, in front of a sunny window. Text: The baking takes 45 minutes in total and the results are wonderful ^^"
+    }
+  ]
+}
