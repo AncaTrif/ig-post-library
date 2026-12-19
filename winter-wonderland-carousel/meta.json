@@ -1,0 +1,48 @@
+{
+  "title": "Winter Wonderland in Szár",
+  "format": "carousel",
+  "post_type": "lifestyle",
+  "photo_dates": [
+    "2026-12-17"
+  ],
+  "season": [
+    "winter",
+    "cold season"
+  ],
+  "tags": [
+    "winter",
+    "landscape",
+    "fields",
+    "hilltop",
+    "village",
+    "hungary",
+    "szár",
+    "rose hips",
+    "minimal",
+    "white frame"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A white-walled village house beside a garden bed with dried hydrangea heads, a bare tree and wooden poles under a pale grey sky."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "A lone figure on a stone monument on a grassy hilltop under a pale grey sky."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "Winter fields and hills with a village in the distance and a red roof among bare trees."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A view over frosty golden-green fields to a distant village and bare trees under a soft grey sky."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Frosty dry grass with a bare rose hip branch carrying red berries, seen from above with two pairs of shoes at the edge."
+    }
+  ]
+}
