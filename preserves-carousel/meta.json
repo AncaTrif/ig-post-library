@@ -1,0 +1,74 @@
+{
+  "title": "Preserving: Jars, Broth and Tradition",
+  "format": "carousel",
+  "post_type": "food",
+  "photo_dates": [
+    "2026-11-26",
+    "2026-11-30"
+  ],
+  "season": [
+    "autumn",
+    "winter",
+    "cold season"
+  ],
+  "tags": [
+    "preserves",
+    "jars",
+    "broth",
+    "brühe",
+    "vegetable broth",
+    "pickle brine",
+    "schmalz",
+    "zarzavat",
+    "hefewasser",
+    "einkochen",
+    "pantry",
+    "tradition",
+    "romanian",
+    "hungarian"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A hand holding a glass jar of pale golden vegetable broth with a handwritten label reading \"Brühe\", above a kitchen table with half a pumpkin and vegetables."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "A hand holding a jar of preserved red peppers in a bright kitchen, with a small child in a yellow top at the table behind."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "A hand holding a jar of murky golden-green pickle brine in front of a window and a snake plant."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A hand holding a jar of murky pickle brine with a handwritten label reading \"Pickle brine\", in front of a window and a snake plant."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "A hand holding a jar of red-orange homemade zarzavat labelled \"Mama's Zarzavat\" in front of a window and a snake plant."
+    },
+    {
+      "file": "06.jpg",
+      "alt": "A hand holding a jar of golden yeast water labelled \"hefewasser\" in a room with a wooden floor."
+    },
+    {
+      "file": "07.mp4",
+      "alt": "A video of a hand holding a jar of bright yellow schmalz with a handwritten label, with the white text \"and schmalz for cooking delicious chicken dishes\"."
+    },
+    {
+      "file": "08.mp4",
+      "alt": "A video of a hand holding an open jar of pale broth labelled \"broth\" above a wooden floor, with white text about the Germanic root of the words brühe and broth."
+    },
+    {
+      "file": "09.jpg",
+      "alt": "Four jars of pale green vegetable broth labelled \"Veggie broth\", \"Brühe\", \"broth\" and \"More broth\" standing on a table with a woven mat."
+    },
+    {
+      "file": "10.jpg",
+      "alt": "A close-up of a hand holding a jar of murky pickle brine in front of a window and a snake plant."
+    }
+  ]
+}
