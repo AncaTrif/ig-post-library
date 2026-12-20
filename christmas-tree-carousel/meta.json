@@ -1,0 +1,45 @@
+{
+  "title": "Christmas Trees and Childhood Windows",
+  "format": "carousel",
+  "post_type": "personal",
+  "photo_dates": [
+    "2026-12-19"
+  ],
+  "season": [
+    "winter",
+    "christmas",
+    "cold season"
+  ],
+  "tags": [
+    "christmas",
+    "christmas tree",
+    "paper star",
+    "childhood",
+    "memories",
+    "romanian",
+    "grandmother",
+    "village",
+    "lights",
+    "tinsel"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A lit Christmas tree with a paper star seen through a house window at night, with white text: As a child, I loved peeking into people's homes at Christmas."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "A glowing Christmas tree under a large paper star in a warm living room, with white text: Grandma's village was dark, and Christmas trees in the windows showed us the way."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "A wider view of the lit Christmas tree, the paper star and a barrel cactus on the floor, with white text: There were tinsel and candy, and little lights flashing in unexpected hues."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A close-up of a large paper star above the lit Christmas tree, with white text: Now every tree I see from outside brings that warmth back."
+    }
+  ]
+}
