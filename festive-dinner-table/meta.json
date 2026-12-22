@@ -1,0 +1,66 @@
+{
+  "title": "Festive Dinner with Friends",
+  "format": "carousel",
+  "post_type": "food",
+  "photo_dates": [
+    "2026-12-19"
+  ],
+  "season": [
+    "winter",
+    "cold season"
+  ],
+  "tags": [
+    "dinner",
+    "dinner party",
+    "budapest",
+    "herceghalom",
+    "birthday party",
+    "aubergine salad",
+    "stuffed eggs",
+    "roast",
+    "beetroot salad",
+    "friends",
+    "festive",
+    "hungary"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A glass cake dome with small pastries on a white table, next to a jar of dark jam."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "A large plate of creamy grey aubergine salad topped with fresh parsley and a wooden spoon, on a white tablecloth."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "An oval platter of halved eggs under a creamy white sauce, sprinkled with parsley and pepper."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A teal bowl of orange-red pepper sauce with a long spoon, beside wine glasses."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "A blue bowl of diced beetroot salad with a chard leaf and a fork."
+    },
+    {
+      "file": "06.jpg",
+      "alt": "A dark blue pot of sliced roast meat held with tongs, beside a plate of meatballs and a bowl of potato salad with spring onion."
+    },
+    {
+      "file": "07.jpg",
+      "alt": "A blue patterned bowl full of tangerines."
+    },
+    {
+      "file": "08.jpg",
+      "alt": "A white dish of vegetable soup with carrots and cauliflower on a kitchen counter, with a mortar and pestle behind."
+    },
+    {
+      "file": "09.jpg",
+      "alt": "A hand holding a white plate with half a stuffed egg, beetroot salad and a slice of pâté."
+    }
+  ]
+}
