@@ -1,0 +1,63 @@
+{
+  "title": "Christmas in Budapest",
+  "format": "carousel",
+  "post_type": "personal",
+  "photo_dates": [
+    "2026-12-18"
+  ],
+  "season": [
+    "winter",
+    "christmas",
+    "cold season"
+  ],
+  "tags": [
+    "budapest",
+    "christmas market",
+    "mulled wine",
+    "jewish bakery",
+    "cafe",
+    "city walk",
+    "winter",
+    "hungary"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A quiet courtyard with bare trees, dark green plants and fallen leaves, surrounded by old arched buildings."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "The same courtyard from another angle, with a bare branching tree, a potted plant and cobblestones."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "A pedestrian street in Budapest in the evening, with people walking and warm Christmas lights on a shop front."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "An arched shop window labelled Kosher, covered with colourful stickers, with a black car in front."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "A shop window full of white and painted porcelain cups, plates and tureens on a lace cloth."
+    },
+    {
+      "file": "06.jpg",
+      "alt": "A bakery cafe corner with a white paper star in the window, a brick wall and wooden bar stools."
+    },
+    {
+      "file": "07.jpg",
+      "alt": "A glass-and-wood door into a bakery kitchen, with a wooden bench and a baker at work inside."
+    },
+    {
+      "file": "08.jpg",
+      "alt": "A barista at the counter of a bakery cafe, with bread on the shelves behind and a paper bag in front."
+    },
+    {
+      "file": "09.jpg",
+      "alt": "A Christmas market square at night with strings of lights, a lit Christmas tree and a crowd of people."
+    }
+  ]
+}
