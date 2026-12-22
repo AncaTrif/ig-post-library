@@ -1,0 +1,51 @@
+{
+  "title": "Witches, Bakers and Boxes of Food",
+  "format": "carousel",
+  "post_type": "lifestyle",
+  "photo_dates": [
+    "2026-12-01",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-14"
+  ],
+  "season": [
+    "winter",
+    "cold season"
+  ],
+  "tags": [
+    "painting",
+    "gouache",
+    "ink",
+    "original art",
+    "illustration",
+    "witch",
+    "baker",
+    "food illustration",
+    "still life",
+    "cozy"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A gouache painting of a tall witch in a black pointed hat and black high-collared dress, sitting on a white stool and stirring a copper pot of red berries and orange slices, on a pink background. The painting is taped to a wooden table and a hand with red nails rests at its edge."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "A gouache painting of a baker in an orange apron, plum jacket and red trousers carrying a large sack over his shoulder, on a pink and dark brown background, taped to a wooden table."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "A gouache painting of an open egg carton seen from above, with six eggs in a purple-brown box on a lilac and pink background."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A gouache painting of a bottle of extra virgin olive oil with a pink label, standing on a dark brown table against a pink wall, held up by a hand at the left edge."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "A gouache painting of a dark bowl filled with yellow-green fruit, seen from above on a pink background, held up by a hand with red nails."
+    }
+  ]
+}
