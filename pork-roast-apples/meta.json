@@ -1,0 +1,73 @@
+{
+  "account": "theillustratedpot",
+  "title": "Cider-Braised Pork Roast with Apples",
+  "format": "carousel",
+  "post_type": "food",
+  "photo_dates": [
+    "2025-10-09",
+    "2025-10-10"
+  ],
+  "season": [
+    "autumn",
+    "winter",
+    "cold season"
+  ],
+  "tags": [
+    "pork roast",
+    "braised pork",
+    "apple cider",
+    "apples",
+    "onions",
+    "comfort food",
+    "sunday roast",
+    "home cooking"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A hand holding a bottle of Van Nahmen apple cider in front of a bright window."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "A raw Duroc pork topside in its packaging inside a steel bowl."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "The raw pork roast held in a steel bowl."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A wooden worktop with olive oil, sprigs of rosemary, salt, a jar of fennel seeds, a tube of mustard, a garlic press and a garlic clove."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "A pot of sliced apples, carrots and onions being stirred with a wooden spoon."
+    },
+    {
+      "file": "06.jpg",
+      "alt": "A white baking dish from above with the pork roast, apple wedges and carrots, and sprigs of rosemary on top."
+    },
+    {
+      "file": "07.jpg",
+      "alt": "Close view of the pork roast topped with onion, rosemary and an apple slice, surrounded by apple wedges."
+    },
+    {
+      "file": "08.jpg",
+      "alt": "A pan of golden cider sauce with carrots, apples and onions."
+    },
+    {
+      "file": "09.jpg",
+      "alt": "The golden brown roast pork on a white plate."
+    },
+    {
+      "file": "10.jpg",
+      "alt": "A plate with sliced pork in apple and onion sauce, carrots, a scoop of mashed potato and shredded cabbage, on a straw placemat."
+    },
+    {
+      "file": "11.jpg",
+      "alt": "A half-eaten plate of pork and sauce with a fork and knife, next to a bowl of potatoes and a small dish with chili peppers."
+    }
+  ]
+}
