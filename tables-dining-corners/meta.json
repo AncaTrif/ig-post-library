@@ -1,0 +1,49 @@
+{
+  "account": "theillustratedpot",
+  "title": "The Table Where Life Happens",
+  "format": "carousel",
+  "post_type": "lifestyle",
+  "photo_dates": [
+    "2025-01-05",
+    "2025-04-04",
+    "2025-04-20"
+  ],
+  "season": [
+    "spring"
+  ],
+  "tags": [
+    "dining table",
+    "dining room",
+    "dining corner",
+    "family table",
+    "home",
+    "spring",
+    "chestnut tree",
+    "breakfast table",
+    "altbau"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A bright dining room with a dark table and chairs by a tall window, wooden floorboards and a kitchen with a green cabinet at the right. Text: This is the table where life happens."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "A dark dining table by a tall window with green trees outside, a woven lamp above it, a vase with dried grasses, jars and a plate. Text: Spring days arrive here first, through the green leaves of the chestnut tree outside the window."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "A long dark dining table with chairs by a tall window, a woven pendant lamp and a painting of flowers on the wall. Text: It gets terribly dirty and scratched, and sharp instruments fall from it to hurt the floorboards underneath."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A long breakfast table with a green patterned cloth, woven place mats, bread, salad, a red pot and a French press, with a child peeking from behind a chair. Text: Here friends dine, children play and family gathers."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "A close view of the laid breakfast table with a croissant, cucumber and pepper sticks, a red pot, a candle and a French press, and a small child looking over the edge. Text: It is one of my favorite spots in the world."
+    }
+  ]
+}
