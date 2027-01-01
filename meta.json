@@ -1,0 +1,33 @@
+{
+  "account": "theillustratedpot",
+  "title": "Family Lasagna with Zucchini, Ricotta and Gouda",
+  "format": "reel",
+  "cover": "cover.jpg",
+  "post_type": "food",
+  "photo_dates": [
+    "2026-10-24"
+  ],
+  "season": [
+    "winter",
+    "cold season"
+  ],
+  "tags": [
+    "lasagna",
+    "zucchini",
+    "ricotta",
+    "gouda",
+    "bechamel",
+    "meat sauce",
+    "comfort food",
+    "family lunch",
+    "baked"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "reel.mp4",
+      "alt": "A kitchen video of a family lasagna being made: minced meat browning in a cast iron pan, grated zucchini cooked into a tomato ragù, a ricotta béchamel whisked in a saucepan, Gouda sprinkled into the baking dish, then the golden baked lasagna with a slice lifted out, a tomato, cucumber and feta salad, and a messy, inviting lunch table. Text: the ingredients and steps of the recipe, ending with: despite the mess on the table, it was a delicious lunch!"
+    }
+  ]
+}
