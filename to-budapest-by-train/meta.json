@@ -20,7 +20,14 @@
     "winter",
     "childhood"
   ],
-  "pin_to_date": null,
+   "pin_to_date": null,
   "not_before": null,
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "slides": [
+    {
+      "file": "Train reel.mp4",
+      "alt": "A video of a train ride to Budapest in winter."
+    }
+  ]
 }
+
