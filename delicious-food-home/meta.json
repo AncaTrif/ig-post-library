@@ -1,0 +1,60 @@
+{
+  "title": "Guacamole Story",
+  "format": "carousel",
+  "post_type": "food",
+  "photo_dates": [
+    "2026-12-19"
+  ],
+  "season": [
+    "all year"
+  ],
+  "tags": [
+    "guacamole",
+    "avocado",
+    "lemon",
+    "sea salt",
+    "cumin",
+    "pomegranate",
+    "olive oil",
+    "smoked paprika",
+    "jalapeno",
+    "homemade",
+    "simple"
+  ],
+  "pin_to_date": null,
+  "not_before": null,
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Mashed avocado on a white plate with a fork, seen from above on a pale kitchen counter, with a kettle at the top. Text: There is nothing more delicious than a bowl of guacamole."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Mashed avocado on a white plate with a fork, seen from above on a pale kitchen counter, with a kettle at the top. Text: What more does one need than some sea salt and some lemon juice?"
+    },
+    {
+      "file": "03.jpg",
+      "alt": "Mashed avocado on a white plate with a fork, seen from above on a pale kitchen counter, with a kettle at the top. Text: Some might add a bit of ground cumin,"
+    },
+    {
+      "file": "04.jpg",
+      "alt": "Mashed avocado on a white plate with a fork, seen from above on a pale kitchen counter, with a kettle at the top. Text: some pomegranate seeds,"
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Mashed avocado on a white plate with a fork, seen from above on a pale kitchen counter, with a kettle at the top. Text: or drops of a good olive oil,"
+    },
+    {
+      "file": "06.jpg",
+      "alt": "Mashed avocado on a white plate with a fork, seen from above on a pale kitchen counter, with a kettle at the top. Text: or a tiny pinch of smoked paprika,"
+    },
+    {
+      "file": "07.jpg",
+      "alt": "Mashed avocado on a white plate with a fork, seen from above on a pale kitchen counter, with a kettle at the top. Text: or some pickled jalapeños,"
+    },
+    {
+      "file": "08.jpg",
+      "alt": "Mashed avocado on a white plate with a fork, seen from above on a pale kitchen counter, with a kettle at the top. Text: or even a tiny pinch of sugar."
+    }
+  ]
+}
